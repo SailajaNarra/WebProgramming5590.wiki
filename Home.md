@@ -1,6 +1,12 @@
 # ICP-1 Wiki
 
-# Github account creation:
+# 1) Github account creation:
+## Created a new account for Github
+![Github account](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Github%20account.PNG)
 
-1) Created a new account for Github
+# 2) Installed Webstorm on my machine:
+## Installed Webstorm on my machine and created an account
+
+
+
 
