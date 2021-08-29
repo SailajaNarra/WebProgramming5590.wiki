@@ -1,1 +1,6 @@
-Welcome to the WebProgramming5590 wiki!
+# ICP-1 Wiki
+
+# Github account creation:
+
+1) Created a new account for Github
+
