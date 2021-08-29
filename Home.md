@@ -14,6 +14,9 @@
 
 # 4) New File creation and updating the repository
 ## Created a new file "Demo.txt" and committed it to the main branch.
+![Creating new file](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20new%20file.PNG)
+
+
 
 
 
