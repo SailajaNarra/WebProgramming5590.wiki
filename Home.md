@@ -10,6 +10,12 @@
 
 # 3) Creating a new Repository in Github:
 ## I have created a new Repository in Github
+![Creating new repository](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20Repository.PNG)
+
+# 4) New File creation and updating the repository
+## Created a new file "Demo.txt" and committed it to the main branch.
+
+
 
 
 
