@@ -33,21 +33,23 @@
 ![Running the HTML file](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Running%20the%20sample%20HTML%20file.PNG)
 
 # 9) Creating child branch and pull request
-
+### Created a child branch "ICP1 - branch" and created a Pull request to merge it into the Parent branch
 ![Child Branch](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20child%20branch.PNG)
 
-# Pull request to merge child branch to parent branch
+## Pull request to merge child branch to parent branch
 
 ![Merge branch](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Merge%20branch.PNG)
 
 # 10) Creating Issue
-## Created a sample Issue "ICP-1 Pull request" in the repository
+###  Created a sample Issue "ICP-1 Pull request" in the repository
 ![Creating issue](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20issue.PNG)
 
 # 11) Fork repository
 
-![](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Fork1.PNG)
+### Opened the link "https://github.com/angular/angular" and clicked on "Fork".
+### Now the repository is added to my account.
 
+![](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Fork1.PNG)
 
 ![](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Fork2.PNG)
 
