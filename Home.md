@@ -30,6 +30,7 @@
 
 # 8) Running the HTML file
 ## We can run the sample HTML file created in any of the browser available. I have run the file in Google chrome. We can see the results in a new window of the Chrome.
+![Running the HTML file](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Running%20the%20sample%20HTML%20file.PNG)
 
 
 
