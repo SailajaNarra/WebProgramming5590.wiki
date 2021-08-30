@@ -33,7 +33,7 @@
 ![Running the HTML file](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Running%20the%20sample%20HTML%20file.PNG)
 
 # 9) Creating Issue
-Created a sample Issue :ICP-1 Pull request in the repository
+## Created a sample Issue "ICP-1 Pull request" in the repository
 ![Creating issue](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20issue.PNG)
 
 
