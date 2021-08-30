@@ -36,6 +36,10 @@
 ### Created a child branch "ICP1 - branch" and created a Pull request to merge it into the Parent branch
 ![Child Branch](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20child%20branch.PNG)
 
+### Changes to the demo file in the child branch and pushed to origin.
+
+![](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Update%20to%20child%20branch.PNG)
+
 ## Pull request to merge child branch to parent branch
 
 ![Merge branch](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Merge%20branch.PNG)
