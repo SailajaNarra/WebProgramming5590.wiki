@@ -21,7 +21,12 @@
 ![File posted to cloud](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/File%20posted%20to%20cloud.PNG)
 
 # 6) Creating project in Webstorm IDE
-## Created a new project in the Webstorm IDE.
+## Created a new project "Project-1" in the Webstorm IDE.
+![Creating project in Webstorm](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20project%20in%20WebStorm.PNG)
+
+# 7) Creating HTML file
+## Created a new sample HTML file in Webstorm.
+
 
 
 
