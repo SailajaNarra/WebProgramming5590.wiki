@@ -9,7 +9,7 @@
 ![Webstorm installation](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/WebStorm.PNG)
 
 # 3) Creating a new Repository in Github:
-## I have created a new Repository in Github
+## Created a new Repository "WebProgramming5590" in Github.
 ![Creating new repository](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20Repository.PNG)
 
 # 4) New File creation and updating the repository
@@ -25,11 +25,11 @@
 ![Creating project in Webstorm](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20project%20in%20WebStorm.PNG)
 
 # 7) Creating HTML file
-## Created a new sample HTML file in Webstorm.
+## Created a new sample HTML file "Index.html" in Webstorm.
 ![Creating sample HTML file](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20sample%20HTML.PNG)
 
 # 8) Running the HTML file
-## We can run the sample HTML file created in any of the browser available. I have run the file in Google chrome. We can see the results in a new window of the Chrome.
+## We can run the sample HTML file created in any of the browser available. We can see the results in a new window of the browser.
 ![Running the HTML file](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Running%20the%20sample%20HTML%20file.PNG)
 
 
