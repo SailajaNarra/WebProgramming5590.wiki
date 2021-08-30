@@ -32,11 +32,24 @@
 ## We can run the sample HTML file created in any of the browser available. We can see the results in a new window of the browser.
 ![Running the HTML file](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Running%20the%20sample%20HTML%20file.PNG)
 
-# 9) Creating Issue
+# 9) Creating child branch and pull request
+
+![Child Branch](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20child%20branch.PNG)
+
+# Pull request to merge child branch to parent branch
+
+![Merge branch](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Merge%20branch.PNG)
+
+# 10) Creating Issue
 ## Created a sample Issue "ICP-1 Pull request" in the repository
 ![Creating issue](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Creating%20issue.PNG)
 
+# 11) Fork repository
 
+![](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Fork1.PNG)
+
+
+![](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/Fork2.PNG)
 
 
 
