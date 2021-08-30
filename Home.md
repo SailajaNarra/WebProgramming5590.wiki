@@ -18,6 +18,11 @@
 
 # 5) File posted to Cloud
 ## After committing the file to project, we push the file to cloud. We can find the file posted in cloud.
+![File posted to cloud](https://github.com/SailajaNarra/WebProgramming5590/blob/main/Images/File%20posted%20to%20cloud.PNG)
+
+# 6) Creating project in Webstorm IDE
+## Created a new project in the Webstorm IDE.
+
 
 
 
